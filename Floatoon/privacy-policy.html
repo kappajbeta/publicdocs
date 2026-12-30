@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floatoon — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the Floatoon iOS and iPadOS game." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #d9eef7;
+      --card: #f7f4ec;
+      --ink: #22324d;
+      --muted: #4b617d;
+      --accent: #394b83;
+      --border: rgba(34, 50, 77, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #162436;
+        --card: #1f3147;
+        --ink: #f0f4f8;
+        --muted: #b6c6da;
+        --accent: #8fa6ec;
+        --border: rgba(240, 244, 248, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg), var(--bg));
+      color: var(--ink);
+      line-height: 1.62;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 34px 30px;
+      box-shadow: 0 18px 42px rgba(20, 40, 68, 0.10);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: rgba(57, 75, 131, 0.10);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      margin: 0 0 26px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.18rem;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      margin: 0 0 12px;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 14px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .summary {
+      padding: 16px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(57, 75, 131, 0.05);
+      margin: 18px 0 22px;
+    }
+    .summary p { margin: 0; }
+    footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Floatoon</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: December 26, 2026</p>
+
+    <div class="summary">
+      <p><strong>Short version:</strong> Floatoon does not track you, show ads, create developer accounts, or sell your personal data. Location is optional, rounded to roughly 11 km (0.1°), and used solely to show matching sky weather while you play.</p>
+    </div>
+
+    <h2>1. Information Floatoon Uses</h2>
+    <p>Floatoon is designed to collect as little information as possible:</p>
+    <ul>
+      <li><strong>Optional Coarse Location (Local Conditions):</strong> If you grant "When In Use" location permission, Floatoon rounds your latitude and longitude to the nearest <code>0.1°</code> (roughly 11 km / 7 miles) on your device and sends only those rounded coordinates to the <a href="https://api.met.no/" rel="noopener noreferrer">MET Norway Weather API</a> over HTTPS to retrieve current local weather conditions (such as rain, snow, clouds, or storms). Sunrise/sunset daylight is computed locally on your device. Your coordinates are not stored on any developer server, linked to your identity, or used for tracking. If you deny location permission or turn off Local Conditions in Settings, Floatoon works fully without location access.</li>
+      <li><strong>On-Device Game Data:</strong> High scores, lifetime points, unlocked balloons, local achievement progress, sound/appearance preferences, and saved mid-round checkpoints are stored locally on your device using standard iOS storage (<code>UserDefaults</code> and local app container files).</li>
+      <li><strong>Apple Game Center (Optional):</strong> If you are signed into Game Center on your device, Floatoon submits leaderboard scores and achievement unlocks directly to Apple Game Center. That data is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple's Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>2. Data We Do Not Collect</h2>
+    <ul>
+      <li>No advertising identifiers (IDFA) or third-party ad networks.</li>
+      <li>No third-party analytics, crash-reporting, or tracking SDKs.</li>
+      <li>No names, email addresses, contacts, photos, microphone audio, or user accounts inside the app.</li>
+      <li>No cross-app tracking and no sale or sharing of personal information.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <ul>
+      <li><strong>MET Norway (Norwegian Meteorological Institute):</strong> Receives rounded coordinates (<code>0.1°</code>) over HTTPS solely when Local Conditions is enabled and location access is allowed. See <a href="https://api.met.no/doc/TermsOfService" rel="noopener noreferrer">MET Norway's Terms of Service</a>.</li>
+      <li><strong>Apple Game Center &amp; App Store:</strong> Manages optional leaderboards, achievements, purchases, and standard platform diagnostics per your Apple device settings.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>Floatoon does not operate developer backend servers or user accounts. Local game data stays on your device until you reset it or delete the app. You can revoke location access at any time in <em>iOS Settings &rarr; Privacy &amp; Security &rarr; Location Services &rarr; Floatoon</em>, or disable Local Conditions directly in Floatoon's Settings menu.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Floatoon does not knowingly collect personal information from children or any other users. All optional weather lookups use rounded non-identifying coordinates and no personal profiles are created.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>If Floatoon's privacy practices change in a future update, this page will be updated with a new effective date.</p>
+
+    <h2>7. Contact</h2>
+    <p>For questions about this Privacy Policy or Floatoon support, email <a href="mailto:9sourgrapes@gmail.com">9sourgrapes@gmail.com</a>.</p>
+
+    <footer>
+      &copy; 2026 Krishna Veluri &middot; Floatoon
+    </footer>
+  </main>
+</body>
+</html>
