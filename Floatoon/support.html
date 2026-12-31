@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floatoon — Support</title>
+  <meta name="description" content="Support and feedback for the Floatoon iOS and iPadOS game." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #d9eef7;
+      --card: #f7f4ec;
+      --ink: #22324d;
+      --muted: #4b617d;
+      --accent: #394b83;
+      --border: rgba(34, 50, 77, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #162436;
+        --card: #1f3147;
+        --ink: #f0f4f8;
+        --muted: #b6c6da;
+        --accent: #8fa6ec;
+        --border: rgba(240, 244, 248, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg), var(--bg));
+      color: var(--ink);
+      line-height: 1.62;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 34px 30px;
+      box-shadow: 0 18px 42px rgba(20, 40, 68, 0.10);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: rgba(57, 75, 131, 0.10);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      margin: 0 0 26px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.18rem;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      margin: 0 0 12px;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 14px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .summary {
+      padding: 16px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(57, 75, 131, 0.05);
+      margin: 18px 0 22px;
+    }
+    .summary p { margin: 0; }
+    footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    label { display: block; font-weight: 700; font-size: 0.95rem; margin: 16px 0 6px; }
+    input[type=text], input[type=email], select, textarea {
+      width: 100%; font: inherit; color: var(--ink); background: transparent;
+      border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px;
+    }
+    select option { background: var(--card); color: var(--ink); }
+    textarea { min-height: 150px; resize: vertical; }
+    button {
+      margin-top: 20px; font: inherit; font-weight: 700; color: var(--card);
+      background: var(--accent); border: 0; border-radius: 999px; padding: 12px 26px; cursor: pointer;
+    }
+    button:disabled { opacity: 0.55; cursor: default; }
+    .trap { display: none; }
+    #status { margin-top: 14px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Floatoon</div>
+    <h1>Support</h1>
+    <p class="updated">Send a compliment, report an issue or suggest an idea.</p>
+
+    <form id="support" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY" />
+      <input type="hidden" name="from_name" value="Floatoon Support" />
+      <input type="hidden" name="subject" value="Floatoon feedback" />
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" />
+
+      <label for="type">What is this about?</label>
+      <select id="type" name="type" required>
+        <option value="Issue">Issue</option>
+        <option value="Suggestion">Suggestion</option>
+        <option value="Compliment">Compliment</option>
+      </select>
+
+      <label for="name">Name (optional)</label>
+      <input id="name" type="text" name="name" autocomplete="name" maxlength="100" />
+
+      <label for="email">Your email (optional, only if you want a reply)</label>
+      <input id="email" type="email" name="email" autocomplete="email" maxlength="200" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required maxlength="5000" placeholder="For issues, your device and iOS version help."></textarea>
+
+      <button type="submit">Send</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <h2>Common questions</h2>
+    <p><strong>Where are my scores saved?</strong><br />On your device. Deleting the app removes them.</p>
+    <p><strong>Do I need Game Center?</strong><br />No. It is optional and only used for leaderboards and achievements.</p>
+    <p><strong>Why does Floatoon ask for my location?</strong><br />Only to match the in-game sky to your local weather. It is optional.</p>
+
+    <footer>
+      What you send through this form is delivered by <a href="https://web3forms.com/privacy" rel="noopener noreferrer">Web3Forms</a> and used only to respond to your feedback.
+      See the <a href="privacy-policy.html">Privacy Policy</a>.<br />
+      &copy; 2026 Krishna Veluri &middot; Floatoon
+    </footer>
+  </main>
+  <script>
+    const form = document.getElementById("support");
+    const status = document.getElementById("status");
+    const button = form.querySelector("button");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      button.disabled = true;
+      status.textContent = "Sending…";
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: new FormData(form),
+        });
+        const result = await response.json();
+        if (!response.ok || !result.success) throw new Error(result.message);
+        form.reset();
+        status.textContent = "Thanks! Your message was sent.";
+      } catch (error) {
+        status.textContent = "Your message could not be sent. Please try again later.";
+      }
+      button.disabled = false;
+    });
+  </script>
+</body>
+</html>
